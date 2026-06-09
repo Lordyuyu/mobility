@@ -1,0 +1,29 @@
+# ── 环境变量与密钥 ──
+.env
+.env.*.local
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+.venv/
+venv/
+env/
+
+# ── 输出文件 ──
+output/
+
+# ── IDE / 编辑器 ──
+.idea/
+*.swp
+*.swo
+*~
+
+# ── 操作系统 ──
+.DS_Store
+Thumbs.db
+
+# ── 日志 ──
+*.log
